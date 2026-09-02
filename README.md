@@ -22,7 +22,7 @@ A user-friendly password manager built with React and Vite for storing and manag
 
 ## 📸 Preview
 
-![Password Vault Preview](YOUR_SCREENSHOT_LINK)
+![Password Vault Preview](password-vault-preview.png)
 
 ## 🚀 Getting Started
 
