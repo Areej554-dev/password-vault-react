@@ -23,10 +23,3 @@ A user-friendly password manager built with React and Vite for storing and manag
 ## 📸 Preview
 
 ![Password Vault Preview](password-vault-preview.png)
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Areej554-dev/password-vault-react.git
