@@ -1,15 +1,16 @@
 # 🔐 Password Vault
 
-A secure and user-friendly password manager built with React and Vite.
+A user-friendly password manager built with React and Vite for storing and managing website credentials locally.
 
-## 🚀 Features
+## ✨ Features
 
-- Save website credentials
-- Store usernames and passwords
-- Copy passwords easily
-- Edit and delete saved credentials
-- Responsive user interface
-- Local storage support
+- 🔑 Save website credentials
+- 👤 Store usernames and passwords
+- 📋 Copy passwords easily
+- ✏️ Edit saved credentials
+- 🗑️ Delete saved credentials
+- 📱 Responsive user interface
+- 💾 Local storage support
 
 ## 🛠️ Technologies Used
 
@@ -18,3 +19,14 @@ A secure and user-friendly password manager built with React and Vite.
 - JavaScript
 - Tailwind CSS
 - Local Storage
+
+## 📸 Preview
+
+![Password Vault Preview](YOUR_SCREENSHOT_LINK)
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Areej554-dev/password-vault-react.git
